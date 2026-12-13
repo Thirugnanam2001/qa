@@ -1,0 +1,3 @@
+#  spring.application.name=qa
+qa:
+  os: ${QA_OS:windows}   # override with QA_OS=windows on your laptop
